@@ -12,7 +12,6 @@ I have 9.5+ years of experience running PostgreSQL for large-scale, mission-crit
 - **Containers and Observability:** Kubernetes, CloudNativePG, Docker, Prometheus, Grafana
 
 ## Projects
-
 1. [Ansible PostgreSQL Automation](https://github.com/AakankshaBhat/ansible-postgresql-automation)
 A hands-on project demonstrating PostgreSQL installation and configuration automation using Ansible.
 
@@ -26,6 +25,6 @@ A local Kubernetes-based PostgreSQL platform using CloudNativePG, featuring a th
 
 ## Connect With Me
 
-- 💼 **LinkedIn:** [linkedin.com/in/aakanksha-bhat](https://www.linkedin.com/in/aakanksha-bhat/)
-- 📧 **Email:** [bhat.aakanksha2@gmail.com](mailto:bhat.aakanksha2@gmail.com)
-- 🐙 **GitHub:** [github.com/AakankshaBhat](https://github.com/AakankshaBhat)
+- **LinkedIn:** [linkedin.com/in/aakanksha-bhat](https://www.linkedin.com/in/aakanksha-bhat/)
+- **Email:** [bhat.aakanksha2@gmail.com](mailto:bhat.aakanksha2@gmail.com)
+- **GitHub:** [github.com/AakankshaBhat](https://github.com/AakankshaBhat)
