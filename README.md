@@ -3,12 +3,13 @@
 I have 9.5+ years of experience running PostgreSQL for large-scale, mission-critical production environments, covering high availability, disaster recovery, performance tuning, major version upgrades and Oracle-to-PostgreSQL migrations. I'm now turning this experience into building reusable and reliable automated PostgreSQL platforms.I use this profile to publish the hands-on projects I build along the way.
 
 ## Technical Expertise
-- Databases	PostgreSQL (9.x to 18.x), Oracle
-- HA, DR and replication	Patroni, etcd, streaming and logical replication, pgBackRest, PgBouncer
-- Performance and reliability	Query tuning, autovacuum and bloat tuning and capacity planning
-- Upgrades and migration	pg_upgrade, pg_dump/pg_restore, EDB Migration Toolkit
-- Automation and IaC	Ansible (roles, handlers, group_vars, Vault), CI/CD, Git, Linux
-- Containers and observability	Kubernetes, CloudNativePG, Docker, Prometheus, Grafana
+
+- **Databases:** PostgreSQL (9.x to 18.x), Oracle
+- **HA, DR and Replication:** Patroni, etcd, streaming and logical replication, pgBackRest, PgBouncer
+- **Performance and Reliability:** Query tuning, autovacuum and bloat tuning, capacity planning
+- **Upgrades and Migration:** pg_upgrade, pg_dump/pg_restore, EDB Migration Toolkit
+- **Automation and IaC:** Ansible (roles, handlers, group_vars, Vault), CI/CD, Git, Linux
+- **Containers and Observability:** Kubernetes, CloudNativePG, Docker, Prometheus, Grafana
 
 ## Projects
 
