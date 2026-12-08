@@ -11,10 +11,11 @@ I have 9.5+ years of experience running PostgreSQL for large-scale, mission-crit
 - Containers and observability	Kubernetes, CloudNativePG, Docker, Prometheus, Grafana
 
 ## Projects
-1. [Ansible PostgreSQL Automation]
+
+1. [Ansible PostgreSQL Automation](https://github.com/AakankshaBhat/ansible-postgresql-automation)
 A hands-on project demonstrating PostgreSQL installation and configuration automation using Ansible.
 
-2. [PostgreSQL Kubernetes Platform]
+2. [PostgreSQL Kubernetes Platform](https://github.com/AakankshaBhat/postgres-kubernetes-platform)
 A local Kubernetes-based PostgreSQL platform using CloudNativePG, featuring a three-instance PostgreSQL cluster, persistent storage, and replication.
 
 ## Currently learning and building
