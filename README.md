@@ -1,6 +1,6 @@
 ## Hi, I'm Aakanksha 👋
 
-I have 9.5+ years of experience running PostgreSQL for large-scale, mission-critical production environments, covering high availability, disaster recovery, performance tuning, major version upgrades and Oracle-to-PostgreSQL migrations. I'm now turning this experience into building reusable and reliable automated PostgreSQL platforms.I use this profile to publish the hands-on projects I build along the way.
+I have 9.5+ years of experience running PostgreSQL for large-scale, mission-critical production environments, covering high availability, disaster recovery, performance tuning, major version upgrades and Oracle-to-PostgreSQL migrations. I'm now turning this experience into building reusable and reliable automated PostgreSQL platforms. I use this profile to publish the hands-on projects I build along the way.
 
 ## Technical Expertise
 
@@ -13,15 +13,18 @@ I have 9.5+ years of experience running PostgreSQL for large-scale, mission-crit
 
 ## Projects
 1. [Ansible PostgreSQL Automation](https://github.com/AakankshaBhat/ansible-postgresql-automation)
+
 A hands-on project demonstrating PostgreSQL installation and configuration automation using Ansible.
 
 2. [PostgreSQL Kubernetes Platform](https://github.com/AakankshaBhat/postgres-kubernetes-platform)
+
 A local Kubernetes-based PostgreSQL platform using CloudNativePG, featuring a three-instance PostgreSQL cluster, persistent storage, and replication.
 
 ## Currently learning and building
 - Terraform for infrastructure as code
 - Python and AWS-based database platforms
-- Next steps for my automation work: backup and recovery automation, PostgreSQL high availability, Prometheus and Grafana monitoring, and PostgreSQL on Kubernetes
+- Agentic AI concepts, agents and agent-based workflows
+- Next steps for my automation work: Backup and recovery automation, PostgreSQL high availability, Prometheus and Grafana monitoring
 
 ## Connect With Me
 
