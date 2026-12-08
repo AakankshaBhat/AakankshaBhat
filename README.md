@@ -1,16 +1,29 @@
-## Hi there 👋
+## Hi, I'm Aakanksha 👋
 
-<!--
-**AakankshaBhat/AakankshaBhat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have 9.5+ years of experience running PostgreSQL for large-scale, mission-critical production environments, covering high availability, disaster recovery, performance tuning, major version upgrades and Oracle-to-PostgreSQL migrations. I'm now turning this experience into building reusable and reliable automated PostgreSQL platforms.I use this profile to publish the hands-on projects I build along the way.
 
-Here are some ideas to get you started:
+## Technical Expertise
+- Databases	PostgreSQL (9.x to 18.x), Oracle
+- HA, DR and replication	Patroni, etcd, streaming and logical replication, pgBackRest, PgBouncer
+- Performance and reliability	Query tuning, autovacuum and bloat tuning and capacity planning
+- Upgrades and migration	pg_upgrade, pg_dump/pg_restore, EDB Migration Toolkit
+- Automation and IaC	Ansible (roles, handlers, group_vars, Vault), CI/CD, Git, Linux
+- Containers and observability	Kubernetes, CloudNativePG, Docker, Prometheus, Grafana
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+1. [Ansible PostgreSQL Automation]
+A hands-on project demonstrating PostgreSQL installation and configuration automation using Ansible.
+
+2. [PostgreSQL Kubernetes Platform]
+A local Kubernetes-based PostgreSQL platform using CloudNativePG, featuring a three-instance PostgreSQL cluster, persistent storage, and replication.
+
+## Currently learning and building
+- Terraform for infrastructure as code
+- Python and AWS-based database platforms
+- Next steps for my automation work: backup and recovery automation, PostgreSQL high availability, Prometheus and Grafana monitoring, and PostgreSQL on Kubernetes
+
+## Connect With Me
+
+- 💼 **LinkedIn:** [linkedin.com/in/aakanksha-bhat](https://www.linkedin.com/in/aakanksha-bhat/)
+- 📧 **Email:** [bhat.aakanksha2@gmail.com](mailto:bhat.aakanksha2@gmail.com)
+- 🐙 **GitHub:** [github.com/AakankshaBhat](https://github.com/AakankshaBhat)
