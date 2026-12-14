@@ -18,13 +18,13 @@ A hands-on project demonstrating PostgreSQL installation and configuration autom
 
 2. [PostgreSQL Kubernetes Platform](https://github.com/AakankshaBhat/postgres-kubernetes-platform)
 
-A local Kubernetes-based PostgreSQL platform using CloudNativePG, featuring a three-instance PostgreSQL cluster, persistent storage, and replication.
+A local Kubernetes-based PostgreSQL platform using CloudNativePG, featuring a three-instance PostgreSQL cluster, persistent storage, replication and utilising Barman Cloud Plugin for physical backups and WAL archiving.
 
 ## Currently learning and building
 - Terraform for infrastructure as code
 - Python and AWS-based database platforms
 - Agentic AI concepts, agents and agent-based workflows
-- Next steps for my automation work: Backup and recovery automation, PostgreSQL high availability, Prometheus and Grafana monitoring
+- Next steps for my automation work: PostgreSQL high availability, Prometheus and Grafana monitoring
 
 ## Connect With Me
 
